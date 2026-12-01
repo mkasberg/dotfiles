@@ -15,7 +15,8 @@ time=$(date +%H:%M:%S)
 username=$(whoami)
 
 # Display directory with ~ for home
-display_dir="${cwd/#$HOME/\~}"
+tilde="~"
+display_dir="${cwd/#"$HOME"/$tilde}"
 
 # Git information
 git_info=""
