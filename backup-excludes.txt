@@ -1,11 +1,14 @@
 pp:/home/mkasberg/Android
 pp:/home/mkasberg/AndroidStudioProjects
 pp:/home/mkasberg/code
+pp:/home/mkasberg/Desktop
 pp:/home/mkasberg/Dropbox
 pp:/home/mkasberg/Games/StarCraft-II
 pp:/home/mkasberg/go
 pp:/home/mkasberg/snap
 pp:/home/mkasberg/Videos
+re:(^|/)home/mkasberg/VirtualBox VMs/(?!Windows 95(/|$))
+re:(^|/)home/mkasberg/wii-sd-backup/(?!nand\.bin$)
 pp:/home/mkasberg/.android
 pp:/home/mkasberg/.cache
 pp:/home/mkasberg/.config/Code
@@ -20,3 +23,8 @@ pp:/home/mkasberg/.npm
 pp:/home/mkasberg/.npm-packages
 pp:/home/mkasberg/.rbenv
 pp:/home/mkasberg/.sbt
+pp:/home/mkasberg/.vscode
+pp:/home/mkasberg/.rustup
+pp:/home/mkasberg/.config/Slack
+pp:/home/mkasberg/.config/google-chrome
+pp:/home/mkasberg/.jdks
