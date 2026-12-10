@@ -28,3 +28,8 @@ pp:/home/mkasberg/.rustup
 pp:/home/mkasberg/.config/Slack
 pp:/home/mkasberg/.config/google-chrome
 pp:/home/mkasberg/.jdks
+pp:/home/mkasberg/.config/chromium
+pp:/home/mkasberg/.config/chromium-headless
+pp:/home/mkasberg/.config/mozilla
+pp:/home/mkasberg/.config/Claude
+re:(^|/)home/mkasberg/\.var/app/[^/]+/cache/
