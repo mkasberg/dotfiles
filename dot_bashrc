@@ -203,3 +203,34 @@ if command -v omarchy &> /dev/null; then
         source /usr/share/fzf/key-bindings.bash
     fi
 fi
+
+# Android SDK platform-tools shadows SQLite3 with a worse version.
+# Alias the good version here.
+if [ -x "/usr/bin/sqlite3" ]; then
+    alias sqlite="/usr/bin/sqlite3"
+fi
+
+# Put Coursier on PATH if it exists
+if [ -d "$HOME/.local/share/coursier/bin" ]; then
+    PATH="$HOME/.local/share/coursier/bin:$PATH"
+fi
+
+# Fly.io (if it exists)
+if [ -d "$HOME/.fly" ]; then
+    export FLYCTL_INSTALL="$HOME/.fly"
+    export PATH="$FLYCTL_INSTALL/bin:$PATH"
+fi
+
+# Dokku Client CLI
+alias dokku='bash $HOME/.dokku/contrib/dokku_client.sh'
+
+# Android SDK (if it exists)
+if [ -d "$HOME/Android/Sdk" ]; then
+    export ANDROID_HOME="$HOME/Android/Sdk"
+    export PATH="$ANDROID_HOME/platform-tools:$PATH"
+fi
+
+# Laravel CLI (if it exists)
+if [ -f "$HOME/.config/laravel-cli/env.sh" ]; then
+    . "$HOME/.config/laravel-cli/env.sh"
+fi
